@@ -1,0 +1,378 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto" ,sans-serif;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+header{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    transition: 0.5;
+}
+.iconka1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: beige;
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+}
+
+nav ul li a:hover{
+        color: #7EB693;
+}
+.icon{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ h3{
+    color: #7EB693;
+    font-size: 18px;
+    font-family: "Yellowtail" ,sans-serif;
+    padding: 10px;
+}
+.hero{
+    padding: 50px;
+}
+.hero h1{
+    font-size: 40px;
+}    
+.btn{
+    margin-top: 30px;
+    width: 119px;
+    height: 52px; 
+    border-radius: 10px;
+    background-color: #EFD372;
+    font-size: 15px;
+}
+
+
+.herobola{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.jjj{
+    width: 500px;
+    height: 300px;
+}
+
+.text h1{
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+.card p{
+    color: #274C5B;
+    font-size: 24px;
+     margin-top: 30px;
+}
+
+.ota{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.ota-bola{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 40px;
+}
+.our{
+    font-size: 35px;
+    text-align: center;
+    padding: 50px;
+}
+.bola{
+    margin-top: 50px;
+    width: 400px;
+    height: 550px;
+    background-color: #F9F8F8;
+    border-radius: 30px;
+    
+
+}
+.bola h3{
+    font-size: 20px;
+    padding: 20px;
+}
+.bola h1{
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+}
+.joxori{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.star{
+  background-color: inherit;
+    color: #FFA858;
+    border: none;
+}
+.starota{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 40px;
+}
+.ota2{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   flex-wrap: wrap; 
+   gap: 10px;
+    
+}
+.Testimonial{
+    text-align: center;
+    padding-top: 50px;
+}
+.What{
+    text-align: center;
+}
+
+.imgota{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.the{
+    text-align: center;
+    padding: 15px;
+}
+.card2{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid green;
+    margin: 30px;
+}
+
+.card2 p{
+   text-align: center;
+    padding-top: 60px;
+    font-size: 20px;
+}
+.doda{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+ 
+}
+.doda2{
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.Offer{
+    margin-top: 70px;
+}
+.bola2{
+    width: 920px;
+    height: 96px;
+
+}
+.bola2 h1{
+    padding-bottom: 15px;
+}
+.bola2 p{
+    padding-top: 10px;
+}
+.ota3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+.bog{
+    width: 620px;
+height: 504px;
+border-radius: 30px;
+}
+.kitob{
+    width: 460px;
+height: 400px;
+border-radius: 20px;
+  
+}
+ .kitobota{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px;
+ }
+.boshi{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.boshi .btn{
+    background-color: inherit;
+}
+.yozuv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin: 50px;
+}
+.barg{
+    width: 670px;
+height: 515px;
+
+
+}
+.organic{
+    width: 369px;
+height: 269px;
+text-align: center;
+margin: 50px;
+padding-top: 20px;
+border: 1px solid black;
+
+}
+.organic h2{
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+.organic p{
+    text-align: center;
+}
+.btn2{
+    background-color: white;
+    font-size: 30px;
+    color: black;
+    border: none;
+}
+.organic2{
+    width: 670px;
+height: 369px;
+
+text-align: center;
+
+
+}
+.organic2 p{
+    padding: 20px;
+}
+.kotta{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 50px;
+
+}
+footer{
+    padding: 70px;
+}
+.p{
+    text-align: center;
+    font-size: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.ikonka-menu{
+    display: none;
+    font-size: 30px;
+    border: none;
+    color: #7EB693; 
+}
+
+@media(max-width:768px){
+    nav{
+        display: none;
+    }
+    .iconka1{
+        display: none;
+    }
+    .ikonka-menu{
+        display: block;
+    }
+    main{
+        flex-direction: column;
+    }
+    .herobola{
+        flex-direction: column;
+    }
+    .ota2{
+        margin: 0 auto;
+    }
+    .doda{
+        flex-direction: column;
+    }
+    .doda2{
+        flex-direction: column;
+    }
+    .Offer{
+        text-align: center;
+    }
+    .c{
+        text-align: center;
+    }
+    .ota3{
+        flex-direction: column;
+    }
+    .bog{
+        width: 500px;
+    }
+    .kitobota{
+        flex-direction: column;
+    }
+    .bola2{
+        text-align: center;
+         margin: 40px;
+    }
+    .boshi{
+   flex-direction: column;
+    }
+    .kotta{
+        flex-direction: column;
+    }
+}
